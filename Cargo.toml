@@ -12,5 +12,5 @@ edition = "2021"
 readme = "README.md"
 
 [dependencies]
-rinex = { version = "0.25.0-beta", features = ["flate2"] }
+rinex = { git = "https://github.com/nav-solutions/rinex", rev = "e2afc14f973ee553bc7a8478765ece693c040d3b", features = ["flate2"] }
 clap = { version = "4.5", features = ["derive", "color"] }
